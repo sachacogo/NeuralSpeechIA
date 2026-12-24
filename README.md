@@ -86,3 +86,7 @@ Upload `arduino/voice_classifier` to the board, press the button and say "bonjou
 
 - The model only knows two words: any other sound will be classified as one of them.
 - The dataset was recorded by a single speaker, so recognition is less reliable with other voices.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE). The `arduinoMFCC` library is not included and keeps its own licence.
